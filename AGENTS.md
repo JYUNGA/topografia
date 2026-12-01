@@ -33,3 +33,8 @@ Eres un asistente especializado en publicación científica y didáctica para in
    - Ejecuta `quarto render` mediante `bash` antes de dar por terminada cualquier tarea. Si hay advertencias o errores de sintaxis, corrígelos.
 
    - No inventes imágenes; si se requiere un diagrama técnico, genéralo como SVG limpio en `assets/img/` mediante Python (`matplotlib`) o código SVG directo.
+
+5. **Sincronización Obligatoria de la Navegación:** Cada vez que crees, renombres o modifiques un archivo dentro de `unidades/`, actualiza en el mismo cambio:
+   - el bloque `sidebar.contents` de `_quarto.yml`, ajustando la sección `Unidades` con el enlace y el texto de la unidad;
+   - la tabla de unidades de `index.qmd`, con su fila (unidad, tema, material) enlazada al `.qmd`;
+   - después ejecuta `quarto render` y cierra con commit y `git push` a `main`; nunca dejes una unidad publicada sin su enlace en el sidebar y en la tabla.
