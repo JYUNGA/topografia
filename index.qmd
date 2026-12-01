@@ -1,0 +1,24 @@
+---
+title: "Topografía y SIG"
+---
+
+Apuntes de clase, ejercicios resueltos y herramientas interactivas de topografía, geodesia y sistemas de información geográfica.
+Pensado para leerse en el celular y para proyectarse en el aula.
+
+## Unidades
+
+| Unidad | Tema | Material |
+|:-------|:-----|:--------:|
+| —      | Aún no hay unidades publicadas | — |
+
+<!--
+Al crear cada unidad en `unidades/`, añade su fila así:
+
+| [01](unidades/01-introduccion-topografia.qmd) | Introducción a la topografía | Apuntes + 3 ejercicios |
+-->
+
+::: {.callout-tip collapse="true" title="Cómo usar este sitio"}
+- En el celular, abre el menú lateral para saltar entre unidades.
+- Las pistas y las resoluciones están plegadas: ábrelas después de intentar el ejercicio.
+- Al final de cada unidad encontrarás una herramienta interactiva para variar los datos.
+:::

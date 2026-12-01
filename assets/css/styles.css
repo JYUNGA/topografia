@@ -1,0 +1,86 @@
+/* ==================================================================
+   Diseño dual: lectura en móvil (390 px) + proyección en aula
+   ================================================================== */
+
+/* --- Móvil: cuerpo más grande, márgenes ajustados ---------------- */
+@media (max-width: 575.98px) {
+  body {
+    font-size: 1.05rem;
+    line-height: 1.6;
+  }
+
+  #quarto-content main,
+  main.content {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  h1.title {
+    font-size: 1.6rem;
+    line-height: 1.25;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+
+  /* Evita que las ecuaciones largas rompan el layout de 390 px */
+  mjx-container[display="true"],
+  .math.display {
+    overflow-x: auto;
+    overflow-y: hidden;
+    max-width: 100%;
+  }
+
+  /* Tablas desplazables en horizontal */
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+
+/* --- Proyector: texto legible desde el fondo del aula ----------- */
+@media (min-width: 1200px) {
+  body {
+    font-size: 1.1rem;
+  }
+
+  #quarto-document-content {
+    max-width: 900px;
+  }
+
+  h2 {
+    margin-top: 2rem;
+  }
+}
+
+/* --- Callouts: pistas y resoluciones plegadas ------------------- */
+.callout {
+  border-radius: 0.5rem;
+}
+
+.callout summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* --- Tablas de unidades ---------------------------------------- */
+table.table,
+.table > table {
+  font-size: 0.95rem;
+}
+
+/* --- Impresión / PDF rápido de una unidad ---------------------- */
+@media print {
+  .sidebar,
+  .navbar,
+  #TOC,
+  .callout summary {
+    display: none !important;
+  }
+
+  .callout {
+    break-inside: avoid;
+  }
+}
