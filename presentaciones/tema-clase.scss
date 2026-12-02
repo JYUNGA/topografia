@@ -1,0 +1,118 @@
+/*-- scss:defaults --*/
+
+// Tema limpio de alto contraste para proyección en aula
+$body-color: #101828;
+$presentation-heading-color: #8f1c12;
+$presentation-heading-font-weight: 700;
+$link-color: #8f1c12;
+$presentation-font-size-root: 34px;
+
+/*-- scss:rules --*/
+
+.reveal .slides {
+  text-align: left;
+}
+
+.reveal h1,
+.reveal h2,
+.reveal h3 {
+  letter-spacing: -0.01em;
+  text-transform: none;
+}
+
+.reveal h2 {
+  border-bottom: 3px solid #e4e7ec;
+  padding-bottom: 0.12em;
+  margin-bottom: 0.55em;
+}
+
+.reveal p,
+.reveal li {
+  line-height: 1.35;
+}
+
+.reveal ul {
+  margin-left: 1.1em;
+}
+
+.reveal li {
+  margin-bottom: 0.35em;
+}
+
+/* Diapositiva de título */
+.reveal .title-slide h1 {
+  font-size: 1.85em;
+  line-height: 1.15;
+}
+
+.reveal .title-slide .subtitle {
+  color: #475569;
+  font-size: 0.9em;
+  margin-top: 0.3em;
+}
+
+/* Tablas compactas de datos */
+.reveal table {
+  font-size: 0.62em;
+  width: 100%;
+}
+
+.reveal table th,
+.reveal table td {
+  padding: 0.26em 0.45em;
+  border-bottom: 1px solid #e4e7ec;
+}
+
+.reveal table th {
+  color: #8f1c12;
+  font-size: 0.9em;
+}
+
+/* Formulario: seis ecuaciones en dos columnas */
+.formulario mjx-container[display="true"] {
+  font-size: 0.56em;
+  margin: 0.32em 0;
+}
+
+.formulario ol {
+  margin-left: 1.2em;
+}
+
+.formulario li {
+  margin-bottom: 0.5em;
+}
+
+/* Bloque de resultados que aparece con .fragment */
+.reveal .resultados {
+  background: #fef3f2;
+  border-left: 7px solid #b42318;
+  border-radius: 0.3em;
+  padding: 0.45em 0.75em;
+  margin-top: 0.6em;
+  font-size: 0.82em;
+}
+
+.reveal .resultados strong {
+  color: #8f1c12;
+}
+
+/* Esquema técnico a pantalla completa */
+.reveal .r-stretch {
+  display: block;
+  margin: 0 auto;
+  max-height: 88%;
+}
+
+/* Número de diapositiva discreto */
+.reveal .slide-number {
+  font-size: 0.42em;
+  color: #475569;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 0.2em 0.45em;
+  border-radius: 0.25em;
+}
+
+.reveal .footer {
+  font-size: 0.42em;
+  color: #667085;
+}

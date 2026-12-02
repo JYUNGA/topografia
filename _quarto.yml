@@ -3,7 +3,8 @@ project:
   output-dir: _site
   render:
     - "*.qmd"
-    - "unidades/*.qmd"
+    - "temas/*.qmd"
+    - "presentaciones/*.qmd"
 
 website:
   title: "Topografía y SIG"
@@ -28,11 +29,11 @@ website:
     contents:
       - href: index.qmd
         text: Inicio
-      # Añade aquí cada unidad cuando la crees:
-      # - section: "Unidades"
+      # Añade aquí cada tema cuando lo crees:
+      # - section: "Temas"
       #   contents:
-      #     - href: unidades/01-introduccion.qmd
-      #       text: "01 · Introducción"
+      #     - href: temas/01-introduccion.qmd
+      #       text: "Tema 01 · Introducción"
 
 format:
   html:
